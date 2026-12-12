@@ -9,6 +9,9 @@ publisher: "台灣東方"
 language: 中文
 age_min: 3
 age_max: 12
+age_source: 書店標示
+grade_label:
+reading_level:
 tags:
   - 科普
   - 科學實驗
@@ -16,7 +19,12 @@ tags:
   - 知識讀物
   - 繪本
   - 翻譯
+zhuyin:
 volumes: 9
+pages_min: 32
+pages_max: 32
+characters_min:
+characters_max:
 out_of_print: false
 recommendations:
   - by: "500+ 童書選書計畫（低年級）"

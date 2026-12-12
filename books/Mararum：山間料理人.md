@@ -7,6 +7,9 @@ publisher: "蓋亞"
 language: 中文
 age_min:
 age_max:
+age_source:
+grade_label:
+reading_level:
 tags:
   - 漫畫
   - 臺漫
@@ -14,7 +17,12 @@ tags:
   - 原住民
   - 料理
   - 日治時期
+zhuyin:
 volumes:
+pages_min: 252
+pages_max: 252
+characters_min:
+characters_max:
 out_of_print: false
 recommendations:
   - by: "500+ 童書選書計畫（高年級）"

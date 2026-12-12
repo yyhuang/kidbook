@@ -7,6 +7,9 @@ publisher: "未來出版"
 language: 中文
 age_min: 10
 age_max: 12
+age_source: 書店標示
+grade_label:
+reading_level:
 tags:
   - 校園
   - 幽默
@@ -16,6 +19,10 @@ tags:
   - 翻譯
 zhuyin:
 volumes: 2
+pages_min: 272
+pages_max: 272
+characters_min:
+characters_max:
 out_of_print: false
 recommendations:
   - by: "地方爸爸"

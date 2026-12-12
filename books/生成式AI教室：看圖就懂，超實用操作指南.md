@@ -7,6 +7,9 @@ publisher: "未來出版"
 language: 中文
 age_min: 9
 age_max:
+age_source: 書店標示
+grade_label:
+reading_level:
 tags:
   - 知識讀物
   - 人工智慧
@@ -16,6 +19,10 @@ tags:
   - 翻譯
 zhuyin:
 volumes:
+pages_min: 136
+pages_max: 136
+characters_min:
+characters_max:
 out_of_print: false
 recommendations:
   - by: "地方爸爸"

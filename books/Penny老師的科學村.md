@@ -6,13 +6,21 @@ publisher: "快樂文化"
 language: 中文
 age_min: 3
 age_max: 10
+age_source: 書店標示
+grade_label:
+reading_level:
 tags:
   - 繪本
   - 科普
   - 科學實驗
   - STEAM
   - 臺灣原創
+zhuyin: true
 volumes: 4
+pages_min:
+pages_max:
+characters_min:
+characters_max:
 out_of_print: false
 recommendations:
   - by: "500+ 童書選書計畫（低年級）"

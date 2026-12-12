@@ -8,14 +8,22 @@ publisher: "小木馬"
 language: 中文
 age_min: 6
 age_max: 10
+age_source: 書店標示
+grade_label:
+reading_level:
 tags:
   - 知識讀物
   - 工程
   - 科普
   - 臺灣
-  - 本土創作
+  - 臺灣原創
   - 系列
+zhuyin:
 volumes: 5
+pages_min: 64
+pages_max: 68
+characters_min:
+characters_max:
 out_of_print: false
 recommendations:
   - by: "500+ 童書選書計畫（高年級）"
