@@ -4,6 +4,8 @@ title: ""
 # 作者（多位作者用清單）
 author:
   - ""
+# 出版社（中文版的出版社）
+publisher: ""
 # 語言：中文 或 英文
 language: 中文
 # 適讀年齡（數字，方便之後篩選；只知道一端時另一端留空）
@@ -12,10 +14,16 @@ age_max:
 # 主題標籤（例如：情緒、科學、友誼、橋梁書、繪本）
 tags:
   - ""
+# 冊數（系列書才填，一套一個檔；單本留空）
+volumes:
+# 是否絕版（true 或 false）
+out_of_print: false
 # 推薦人與推薦理由（同一本書有多人推薦時，再加一組 by / reason）
 recommendations:
   - by: ""        # 推薦人
     reason: ""    # 推薦理由
+    grade: ""     # 選填：書單建議的年級，例如 三年級
+    list_category: ""  # 選填：書單自己的分類，例如 知識型讀物
 # 加入日期（YYYY-MM-DD）
 added: ""
 ---
