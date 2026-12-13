@@ -23,11 +23,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2025 好書指南（好書大家讀）"
-    reason: "以幽默圖文提供ADHD者實用技巧，也幫助身邊的人理解。"
-    grade: "國小高年級跨國中"
-    list_category: "入選好書／知識性讀物／翻譯類"
+recommended_by:
+  - "2025 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -39,9 +36,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2025年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/ADHD%E8%BF%B7%E4%BD%A0%E6%95%99%E7%B7%B4%E8%AA%B2.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2025 好書指南（好書大家讀） | 國小高年級跨國中 | 入選好書／知識性讀物／翻譯類 | 以幽默圖文提供ADHD者實用技巧，也幫助身邊的人理解。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2025年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審指出ADHD仍常被誤解，作者以親身經歷讓讀者理解那些被貼上懶散或分心標籤的困難。（[好書大家讀 2025年，評審孫菊君](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/ADHD%E8%BF%B7%E4%BD%A0%E6%95%99%E7%B7%B4%E8%AA%B2.md)）
-- 評審欣賞插圖可愛、排版輕巧，可以從任何一頁開始讀，也適合跳讀或反覆讀。（[好書大家讀 2025年，評審孫菊君](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/ADHD%E8%BF%B7%E4%BD%A0%E6%95%99%E7%B7%B4%E8%AA%B2.md)）
-- 評審認為本書對ADHD者是實用溫暖的工具，對親友與教育工作者則是理解與支持的窗口。（[好書大家讀 2025年，評審孫菊君](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/ADHD%E8%BF%B7%E4%BD%A0%E6%95%99%E7%B7%B4%E8%AA%B2.md)）
+評審指出ADHD仍常被誤解，作者以親身經歷，讓讀者理解那些被貼上懶散或分心標籤的困難。插圖可愛、排版輕巧，可以從任何一頁開始讀，也適合跳讀或反覆讀；對ADHD者是實用溫暖的工具，對親友與教育工作者則是理解與支持的窗口。（[好書大家讀 2025年，評審孫菊君](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/ADHD%E8%BF%B7%E4%BD%A0%E6%95%99%E7%B7%B4%E8%AA%B2.md)）

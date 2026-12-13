@@ -24,11 +24,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2024 好書指南（好書大家讀）"
-    reason: "把小失誤變成創作起點，鼓勵孩子以想像力看待錯誤。"
-    grade: "學齡前跨國小低年級"
-    list_category: "年度最佳少年兒童讀物／圖畫書及幼兒讀物／翻譯類"
+recommended_by:
+  - "2024 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -40,9 +37,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2024年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/BEAUTIFUL%20OOPS%EF%BC%81%E7%BE%8E%E9%BA%97%E7%9A%84%E9%8C%AF%E8%AA%A4.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2024 好書指南（好書大家讀） | 學齡前跨國小低年級 | 年度最佳少年兒童讀物／圖畫書及幼兒讀物／翻譯類 | 把小失誤變成創作起點，鼓勵孩子以想像力看待錯誤。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2024年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審認為孩子動作還不靈巧、常不小心弄髒弄壞東西，本書正好把這些時刻轉成鍛鍊想像力的機會。（[好書大家讀 2024年，評審許敏雄](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/BEAUTIFUL%20OOPS%EF%BC%81%E7%BE%8E%E9%BA%97%E7%9A%84%E9%8C%AF%E8%AA%A4.md)）
-- 評審欣賞書中示範同一個污漬或破洞可以有許多種聯想，讓問題有多元的解答。（[好書大家讀 2024年，評審許敏雄](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/BEAUTIFUL%20OOPS%EF%BC%81%E7%BE%8E%E9%BA%97%E7%9A%84%E9%8C%AF%E8%AA%A4.md)）
-- 評審指出本書傳達錯誤不必只被視為失敗，換個方式看就可能變成另一種美好效果。（[好書大家讀 2024年，評審許敏雄](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/BEAUTIFUL%20OOPS%EF%BC%81%E7%BE%8E%E9%BA%97%E7%9A%84%E9%8C%AF%E8%AA%A4.md)）
+評審認為孩子動作還不靈巧，常不小心弄髒弄壞東西，本書正好把這些時刻變成鍛鍊想像力的機會，示範同一個污漬或破洞可以有許多聯想。錯誤不必只被視為失敗，換個方式看，就可能變成另一種美好效果。（[好書大家讀 2024年，評審許敏雄](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/BEAUTIFUL%20OOPS%EF%BC%81%E7%BE%8E%E9%BA%97%E7%9A%84%E9%8C%AF%E8%AA%A4.md)）

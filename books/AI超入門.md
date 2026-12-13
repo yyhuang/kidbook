@@ -25,11 +25,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2024 好書指南（好書大家讀）"
-    reason: "親切引導孩子認識並謹慎善用AI工具。"
-    grade: "國小高年級跨國中"
-    list_category: "入選好書／知識性讀物／翻譯類"
+recommended_by:
+  - "2024 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -41,9 +38,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2024年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/AI%E8%B6%85%E5%85%A5%E9%96%80.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2024 好書指南（好書大家讀） | 國小高年級跨國中 | 入選好書／知識性讀物／翻譯類 | 親切引導孩子認識並謹慎善用AI工具。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2024年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審肯定本書以正面態度回應孩子使用AI時該注意什麼、如何善用的問題。（[好書大家讀 2024年，評審何郁庭](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/AI%E8%B6%85%E5%85%A5%E9%96%80.md)）
-- 評審欣賞書中介紹多種AI工具，讓讀者全面了解AI的能力。（[好書大家讀 2024年，評審何郁庭](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/AI%E8%B6%85%E5%85%A5%E9%96%80.md)）
-- 評審指出本書強調人要以自己的思考為前提使用AI，重視自身知識與判斷力。（[好書大家讀 2024年，評審何郁庭](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/AI%E8%B6%85%E5%85%A5%E9%96%80.md)）
+評審肯定本書以正面態度回應孩子使用AI時該注意什麼、如何善用的問題，並介紹多種AI工具，讓讀者全面了解AI的能力。書中也強調，人要以自己的思考為前提使用AI，重視自身的知識與判斷力。（[好書大家讀 2024年，評審何郁庭](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/AI%E8%B6%85%E5%85%A5%E9%96%80.md)）

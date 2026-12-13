@@ -25,11 +25,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2025 好書指南（好書大家讀）"
-    reason: "以真實案例和白話解說，帶讀者思考法律爭議並保護自己。"
-    grade: "國中"
-    list_category: "入選好書／知識性讀物／編著類"
+recommended_by:
+  - "2025 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -43,9 +40,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2025年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/What%20The%20%E6%B3%95.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2025 好書指南（好書大家讀） | 國中 | 入選好書／知識性讀物／編著類 | 以真實案例和白話解說，帶讀者思考法律爭議並保護自己。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2025年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審指出許多法律爭議就發生在日常生活中，但大家對法律陌生，容易輕忽事件嚴重性。（[好書大家讀 2025年，評審曾惠芸](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/What%20The%20%E6%B3%95.md)）
-- 評審肯定書中教讀者如何應對生活中的法律問題，避免受害或觸法。（[好書大家讀 2025年，評審曾惠芸](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/What%20The%20%E6%B3%95.md)）
-- 評審提到每個案例都附有QR code影片，讓議題更容易理解，適合親子共讀與思考。（[好書大家讀 2025年，評審曾惠芸](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/What%20The%20%E6%B3%95.md)）
+《What The法 Ⅱ：法律誰說了算？若你是法官，你會怎麼判？》：評審指出許多法律爭議就發生在日常生活中，但大家對法律陌生，容易輕忽事件的嚴重性。書中教讀者如何應對生活中的法律問題，避免受害或觸法，每個案例都附有QR code影片，讓議題更容易理解，適合親子共讀與思考。（[好書大家讀 2025年，評審曾惠芸](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/What%20The%20%E6%B3%95.md)）

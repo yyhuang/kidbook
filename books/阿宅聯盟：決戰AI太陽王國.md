@@ -24,11 +24,8 @@ pages_max: 248
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "500+ 童書選書計畫（高年級）"
-    reason: "從科技與國際議題，認識課本之外的世界。（書單此分類的說明）"
-    grade: "高年級"
-    list_category: "知識型讀物：世界與科技"
+recommended_by:
+  - "500+ 童書選書計畫（高年級）"
 added: "2026-12-12"
 ---
 
@@ -41,6 +38,12 @@ added: "2026-12-12"
 年齡照博客來的分類「6-10歲」（原版和增訂版都是）。
 
 資料來源：[博客來：原版](https://www.books.com.tw/products/0010887163)、[博客來：長銷增訂版](https://www.books.com.tw/products/0011064782)、[天下雜誌報導](https://www.cw.com.tw/article/5118353)、[博客來：阿宅聯盟：量子危機](https://www.books.com.tw/products/0010940976)
+
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 500+ 童書選書計畫（高年級） | 高年級 | 知識型讀物：世界與科技 | 從科技與國際議題，認識課本之外的世界。（書單此分類的說明） |
 
 ## 讀者心得重點
 

@@ -23,11 +23,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2025 好書指南（好書大家讀）"
-    reason: "以幽默自嘲的成長書信，陪伴邊緣的孩子找到自己的位置。"
-    grade: "國小高年級跨國中"
-    list_category: "年度最佳少年兒童讀物／文學讀物／創作類"
+recommended_by:
+  - "2025 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -39,9 +36,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2025年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E6%89%BE%E5%88%B0%E4%BA%BA%E7%94%9FC%E4%BD%8D%E7%9A%84%E9%82%8A%E7%B7%A3%E4%BA%BA.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2025 好書指南（好書大家讀） | 國小高年級跨國中 | 年度最佳少年兒童讀物／文學讀物／創作類 | 以幽默自嘲的成長書信，陪伴邊緣的孩子找到自己的位置。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2025年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審欣賞書中沒有冠冕堂皇的成功祕訣，而是充滿自嘲、笑中帶淚的真實故事。（[好書大家讀 2025年，評審黃宏輝](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E6%89%BE%E5%88%B0%E4%BA%BA%E7%94%9FC%E4%BD%8D%E7%9A%84%E9%82%8A%E7%B7%A3%E4%BA%BA.md)）
-- 評審指出文字輕鬆幽默卻有深刻洞察，像日記也像朋友閒聊，讀者能在許多場景中看見自己渴望融入又怕出錯的心情。（[好書大家讀 2025年，評審黃宏輝](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E6%89%BE%E5%88%B0%E4%BA%BA%E7%94%9FC%E4%BD%8D%E7%9A%84%E9%82%8A%E7%B7%A3%E4%BA%BA.md)）
-- 評審推薦給被貼上「邊緣人」標籤的孩子與青少年，也推薦給仍在尋找自我定位的大人。（[好書大家讀 2025年，評審黃宏輝](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E6%89%BE%E5%88%B0%E4%BA%BA%E7%94%9FC%E4%BD%8D%E7%9A%84%E9%82%8A%E7%B7%A3%E4%BA%BA.md)）
+評審欣賞書中沒有冠冕堂皇的成功祕訣，而是充滿自嘲、笑中帶淚的真實故事，文字輕鬆幽默卻有深刻洞察，像日記也像朋友閒聊，讀者能在許多場景裡看見自己渴望融入又怕出錯的心情。推薦給被貼上「邊緣人」標籤的孩子與青少年，也推薦給仍在尋找自我定位的大人。（[好書大家讀 2025年，評審黃宏輝](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E6%89%BE%E5%88%B0%E4%BA%BA%E7%94%9FC%E4%BD%8D%E7%9A%84%E9%82%8A%E7%B7%A3%E4%BA%BA.md)）

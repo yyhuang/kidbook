@@ -24,10 +24,8 @@ pages_max: 272
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "地方爸爸"
-    reason: "列在他給中高年級孩子的選書裡，沒有另外寫推薦理由。"
-    grade: "中高年級"
+recommended_by:
+  - "地方爸爸"
 added: "2026-12-12"
 ---
 
@@ -41,6 +39,12 @@ added: "2026-12-12"
 2. 抓鬼偵探直播中
 
 資料來源：[博客來：妮娜想當YouTuber 1](https://www.books.com.tw/products/0011019099)、[博客來：妮娜想當YouTuber 2](https://www.books.com.tw/products/0011024864)、[buybookbook：妮娜想當YouTuber 1](https://buybookbook.com/products/youtuber-1)
+
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 地方爸爸 | 中高年級 |  | 列在他給中高年級孩子的選書裡，沒有另外寫推薦理由。 |
 
 ## 讀者心得重點
 

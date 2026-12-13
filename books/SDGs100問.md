@@ -23,11 +23,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2025 好書指南（好書大家讀）"
-    reason: "以問答和圖解系統整理SDGs，結構清楚又引人入勝。"
-    grade: "國小中高年級"
-    list_category: "入選好書／知識性讀物／創作類"
+recommended_by:
+  - "2025 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -39,9 +36,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2025年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/SDGs100%E5%95%8F.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2025 好書指南（好書大家讀） | 國小中高年級 | 入選好書／知識性讀物／創作類 | 以問答和圖解系統整理SDGs，結構清楚又引人入勝。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2025年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審肯定本書不像傳統百科那樣零碎，而是先歸納出四大重點，結構穩健扎實。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/SDGs100%E5%95%8F.md)）
-- 評審欣賞以100個問句引發好奇，以及圖像確實把文字轉化為視覺資訊，而非裝飾。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/SDGs100%E5%95%8F.md)）
-- 評審建議小讀者先讀第100問，了解自己也能為永續做些什麼。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/SDGs100%E5%95%8F.md)）
+評審肯定本書不像傳統百科那樣零碎，而是先歸納出四大重點，結構穩健扎實。100個問句引發好奇，圖像也確實把文字轉化為視覺資訊，而非只是裝飾；建議小讀者先讀第100問，了解自己也能為永續做些什麼。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/SDGs100%E5%95%8F.md)）

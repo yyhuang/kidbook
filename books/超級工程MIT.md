@@ -25,11 +25,8 @@ pages_max: 68
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "500+ 童書選書計畫（高年級）"
-    reason: "從科技與國際議題，認識課本之外的世界。（書單此分類的說明；另列為「工程與生活科學」亮點代表書）"
-    grade: "高年級"
-    list_category: "知識型讀物：世界與科技"
+recommended_by:
+  - "500+ 童書選書計畫（高年級）"
 added: "2026-12-12"
 ---
 
@@ -48,6 +45,12 @@ added: "2026-12-12"
 適讀年齡照博客來各冊的分類「6-10歲」。
 
 資料來源：[博客來：超級工程MIT書盒典藏版（共5冊）](https://www.books.com.tw/products/0010977567)、[博客來：穿越雪山隧道](https://www.books.com.tw/products/0010854256)、[博客來：觸碰天際的台北101](https://www.books.com.tw/products/0010880970)、[博客來：把水留住的曾文水庫](https://www.books.com.tw/products/0010949769)、[博客來：觸碰天際的台北101 增訂版](https://www.books.com.tw/products/0011047390)、[文化部第44次中小學生讀物選介評審報告](https://book.moc.gov.tw/book/new/doc/report_44.pdf)
+
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 500+ 童書選書計畫（高年級） | 高年級 | 知識型讀物：世界與科技 | 從科技與國際議題，認識課本之外的世界。（書單此分類的說明；另列為「工程與生活科學」亮點代表書） |
 
 ## 讀者心得重點
 

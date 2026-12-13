@@ -22,11 +22,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2024 好書指南（好書大家讀）"
-    reason: "以金繼為喻，探討破碎後重建與再生的力量。"
-    grade: "國中"
-    list_category: "入選好書／圖畫書及幼兒讀物／翻譯類"
+recommended_by:
+  - "2024 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -38,8 +35,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2024年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/%E9%87%91%E7%B9%BC%20Kintsugi.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2024 好書指南（好書大家讀） | 國中 | 入選好書／圖畫書及幼兒讀物／翻譯類 | 以金繼為喻，探討破碎後重建與再生的力量。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2024年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審說明金繼是修補殘缺陶瓷並保留修飾痕跡的技法，呈現另一種修復之美。（[好書大家讀 2024年，評審許敏雄](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/%E9%87%91%E7%B9%BC%20Kintsugi.md)）
-- 評審認為本書描寫遭逢變故後的再生與重組，與當今世界的對立互斥相呼應。（[好書大家讀 2024年，評審許敏雄](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/%E9%87%91%E7%B9%BC%20Kintsugi.md)）
+評審說明金繼是修補殘缺陶瓷、並保留修飾痕跡的技法，呈現另一種修復之美。本書描寫遭逢變故後的再生與重組，正與當今世界的對立互斥相呼應。（[好書大家讀 2024年，評審許敏雄](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2024/%E9%87%91%E7%B9%BC%20Kintsugi.md)）

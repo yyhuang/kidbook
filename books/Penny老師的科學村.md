@@ -22,11 +22,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "500+ 童書選書計畫（低年級）"
-    reason: "從生活裡發現知識。（書單此分類的說明）"
-    grade: "一年級"
-    list_category: "知識繪本"
+recommended_by:
+  - "500+ 童書選書計畫（低年級）"
 added: "2026-12-12"
 ---
 
@@ -42,6 +39,12 @@ added: "2026-12-12"
 4. 彩虹公主的邀請（熱與溫度）
 
 資料來源：[博客來：Penny老師的科學村1-4](https://www.books.com.tw/products/0010859279)、[誠品線上](https://www.eslite.com/product/1003304082847674)、[金石堂：Penny玩科學書系](https://www.kingstone.com.tw/bookpublish/publist?pubno=61740&subkind=series&classname=Penny%E7%8E%A9%E7%A7%91%E5%AD%B8)
+
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 500+ 童書選書計畫（低年級） | 一年級 | 知識繪本 | 從生活裡發現知識。（書單此分類的說明） |
 
 ## 讀者心得重點
 

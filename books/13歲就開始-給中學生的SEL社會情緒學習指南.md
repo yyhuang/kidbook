@@ -29,11 +29,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2025 好書指南（好書大家讀）"
-    reason: "由臨床心理師針對中學生成長痛點，提供實用的SEL指引。"
-    grade: "國中"
-    list_category: "入選好書／知識性讀物／創作類"
+recommended_by:
+  - "2025 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -45,9 +42,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2025年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/13%E6%AD%B2%E5%B0%B1%E9%96%8B%E5%A7%8B-%E7%B5%A6%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%9A%84SEL%E7%A4%BE%E6%9C%83%E6%83%85%E7%B7%92%E5%AD%B8%E7%BF%92%E6%8C%87%E5%8D%97.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2025 好書指南（好書大家讀） | 國中 | 入選好書／知識性讀物／創作類 | 由臨床心理師針對中學生成長痛點，提供實用的SEL指引。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2025年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審說明教育部自2025年起推動社會情緒學習（SEL），許多國家也已將其納入教育體系。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/13%E6%AD%B2%E5%B0%B1%E9%96%8B%E5%A7%8B-%E7%B5%A6%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%9A%84SEL%E7%A4%BE%E6%9C%83%E6%83%85%E7%B7%92%E5%AD%B8%E7%BF%92%E6%8C%87%E5%8D%97.md)）
-- 評審指出13歲是人生的重要里程碑，本書屬於「13歲就開始」系列，正好回應這個階段的成長課題。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/13%E6%AD%B2%E5%B0%B1%E9%96%8B%E5%A7%8B-%E7%B5%A6%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%9A%84SEL%E7%A4%BE%E6%9C%83%E6%83%85%E7%B7%92%E5%AD%B8%E7%BF%92%E6%8C%87%E5%8D%97.md)）
-- 評審肯定作者群的專業經驗，針對痛點提出清楚的解決方案，並以漫畫和圖表幫助理解與應用。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/13%E6%AD%B2%E5%B0%B1%E9%96%8B%E5%A7%8B-%E7%B5%A6%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%9A%84SEL%E7%A4%BE%E6%9C%83%E6%83%85%E7%B7%92%E5%AD%B8%E7%BF%92%E6%8C%87%E5%8D%97.md)）
+評審說明教育部自2025年起推動社會情緒學習（SEL），許多國家也已將其納入教育體系；13歲是人生的重要里程碑，本書所屬的系列正好回應這個階段的成長課題。作者群具備專業經驗，針對痛點提出清楚的解決方案，並以漫畫和圖表幫助理解與應用。（[好書大家讀 2025年，評審黃春木](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/13%E6%AD%B2%E5%B0%B1%E9%96%8B%E5%A7%8B-%E7%B5%A6%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%9A%84SEL%E7%A4%BE%E6%9C%83%E6%83%85%E7%B7%92%E5%AD%B8%E7%BF%92%E6%8C%87%E5%8D%97.md)）

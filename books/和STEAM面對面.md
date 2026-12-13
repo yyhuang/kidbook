@@ -26,11 +26,8 @@ pages_max: 32
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "500+ 童書選書計畫（低年級）"
-    reason: "用圖像與生活經驗打開孩子的好奇心。（書單此分類的說明）"
-    grade: "二年級"
-    list_category: "知識繪本"
+recommended_by:
+  - "500+ 童書選書計畫（低年級）"
 added: "2026-12-12"
 ---
 
@@ -53,6 +50,12 @@ added: "2026-12-12"
 蛋、水、紙、鹽、牛奶這幾本有在出版社或博客來頁面看到；檸檬、糖、氣球、肥皂四本是根據一位部落客的整理，書店頁沒有查到，冊數可能需要再確認。適讀年齡各處標法差很多：出版社官網《藏在蛋裡的科學》標 3～5 歲親子共讀，博客來《藏在鹽裡的科學》分在 6～10 歲，《藏在牛奶裡的科學》則分在 10～12 歲類別，所以年齡欄填 3～12 歲涵蓋這些標示。
 
 資料來源：[東方出版社：藏在蛋裡的科學](https://www.1945.com.tw/mod/product/index.php?REQUEST_ID=cGFnZT1kZXRhaWwmUElEPTEzMTM%3D)、[博客來：藏在牛奶裡的科學](https://www.books.com.tw/products/0010966578)、[博客來：藏在鹽裡的科學](https://www.books.com.tw/products/0010960771)、[年年閱讀書坊：《和STEAM面對面》](https://vocus.cc/article/68d4f0affd89780001786841)
+
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 500+ 童書選書計畫（低年級） | 二年級 | 知識繪本 | 用圖像與生活經驗打開孩子的好奇心。（書單此分類的說明） |
 
 ## 讀者心得重點
 

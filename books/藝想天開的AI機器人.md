@@ -24,11 +24,8 @@ pages_max:
 characters_min:
 characters_max:
 out_of_print: false
-recommendations:
-  - by: "2025 好書指南（好書大家讀）"
-    reason: "以愛上藝術的機器人，引導孩子思考AI與人類創造力。"
-    grade: "國小低中年級"
-    list_category: "入選好書／圖畫書及幼兒讀物／翻譯類"
+recommended_by:
+  - "2025 好書指南（好書大家讀）"
 added: "2026-12-13"
 ---
 
@@ -40,9 +37,12 @@ added: "2026-12-13"
 
 資料來源：好書大家讀 2025年《好書指南》（評審導讀全文見 [kidbook-review](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E8%97%9D%E6%83%B3%E5%A4%A9%E9%96%8B%E7%9A%84AI%E6%A9%9F%E5%99%A8%E4%BA%BA.md)，私人 repo）
 
+## 推薦
+
+| 推薦來源 | 年級 | 分類 | 推薦理由 |
+|---|---|---|---|
+| 2025 好書指南（好書大家讀） | 國小低中年級 | 入選好書／圖畫書及幼兒讀物／翻譯類 | 以愛上藝術的機器人，引導孩子思考AI與人類創造力。 |
+
 ## 讀者心得重點
 
-- 以下是好書大家讀 2025年評審導讀的重點，沒有另外上網找讀者心得。
-- 評審認為本書以深入淺出的圖文，讓孩子初步認識AI。（[好書大家讀 2025年，評審李明足](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E8%97%9D%E6%83%B3%E5%A4%A9%E9%96%8B%E7%9A%84AI%E6%A9%9F%E5%99%A8%E4%BA%BA.md)）
-- 評審指出故事以冰冷倉庫與繽紛生活兩極對照，呈現藝術如何融化僵硬的機械化。（[好書大家讀 2025年，評審李明足](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E8%97%9D%E6%83%B3%E5%A4%A9%E9%96%8B%E7%9A%84AI%E6%A9%9F%E5%99%A8%E4%BA%BA.md)）
-- 評審認為本書引導孩子思考如何善用AI，同時發揮人類獨有的思考與覺察能力，勇於想像、不被制約。（[好書大家讀 2025年，評審李明足](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E8%97%9D%E6%83%B3%E5%A4%A9%E9%96%8B%E7%9A%84AI%E6%A9%9F%E5%99%A8%E4%BA%BA.md)）
+評審認為本書以深入淺出的圖文讓孩子初步認識AI，故事用冰冷倉庫與繽紛生活兩極對照，呈現藝術如何融化僵硬的機械化。也引導孩子思考如何善用AI，同時發揮人類獨有的思考與覺察，勇於想像、不被制約。（[好書大家讀 2025年，評審李明足](https://github.com/yyhuang/kidbook-review/blob/main/%E5%A5%BD%E6%9B%B8%E5%A4%A7%E5%AE%B6%E8%AE%80-2025/%E8%97%9D%E6%83%B3%E5%A4%A9%E9%96%8B%E7%9A%84AI%E6%A9%9F%E5%99%A8%E4%BA%BA.md)）
